@@ -34,3 +34,7 @@ print(myScore5)
 myScore1 /= 2
 var myScore6 = myScore1
 print(myScore6)
+
+// Remainder Operator
+var remainder = 10 % 3
+print(remainder)
