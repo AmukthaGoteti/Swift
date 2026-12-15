@@ -17,3 +17,20 @@ let x1: Double = 51
 let y1: Double = 4
 let z1 = x1 / y1
 print(z1)
+
+// Compound Assignment
+var myScore1 = 10
+var myScore2 = myScore1 + 3
+print(myScore2)
+myScore1 += 3
+var myScore3 = myScore1
+print(myScore3)
+myScore1 -= 5
+var myScore4 = myScore1
+print(myScore4)
+myScore1 *= 2
+var myScore5 = myScore1
+print(myScore5)
+myScore1 /= 2
+var myScore6 = myScore1
+print(myScore6)
